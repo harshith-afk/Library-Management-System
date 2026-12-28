@@ -9,7 +9,7 @@ A menu-driven program in Python with a MySQL database.
 - List books that are not yet returned
 
 ## Requirements
-- Python 3.8 or later
+- Python 3.10 or later
 - MySQL Server 8.0.16 or later
 
 ## How to run
